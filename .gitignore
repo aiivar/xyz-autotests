@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+yarn.lock
+
+# Test results
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Build output
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
